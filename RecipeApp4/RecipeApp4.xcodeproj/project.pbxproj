@@ -1,0 +1,585 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		AD68A2692E54833D00B8DEFC /* RecipeApp4App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD68A2682E54833D00B8DEFC /* RecipeApp4App.swift */; };
+		AD6D21802E7BB25B00DF5033 /* GroceryMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD6D217F2E7BB25B00DF5033 /* GroceryMapView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AD68A2012E54787300B8DEFC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD68A1E82E54787100B8DEFC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AD68A1EF2E54787100B8DEFC;
+			remoteInfo = RecipeApp4;
+		};
+		AD68A20B2E54787300B8DEFC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AD68A1E82E54787100B8DEFC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AD68A1EF2E54787100B8DEFC;
+			remoteInfo = RecipeApp4;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		AD68A1F02E54787100B8DEFC /* RecipeApp4.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RecipeApp4.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD68A2002E54787300B8DEFC /* RecipeApp4Tests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RecipeApp4Tests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD68A20A2E54787300B8DEFC /* RecipeApp4UITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RecipeApp4UITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AD68A2682E54833D00B8DEFC /* RecipeApp4App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecipeApp4App.swift; sourceTree = "<group>"; };
+		AD6D217F2E7BB25B00DF5033 /* GroceryMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GroceryMapView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		ADD2488D2E572BEE003B5E31 /* Exceptions for "RecipeApp4" folder in "RecipeApp4" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = AD68A1EF2E54787100B8DEFC /* RecipeApp4 */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		AD68A1F22E54787100B8DEFC /* RecipeApp4 */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				ADD2488D2E572BEE003B5E31 /* Exceptions for "RecipeApp4" folder in "RecipeApp4" target */,
+			);
+			path = RecipeApp4;
+			sourceTree = "<group>";
+		};
+		AD68A2032E54787300B8DEFC /* RecipeApp4Tests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RecipeApp4Tests;
+			sourceTree = "<group>";
+		};
+		AD68A20D2E54787300B8DEFC /* RecipeApp4UITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = RecipeApp4UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		AD68A1ED2E54787100B8DEFC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD68A1FD2E54787300B8DEFC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD68A2072E54787300B8DEFC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AD68A1E72E54787100B8DEFC = {
+			isa = PBXGroup;
+			children = (
+				AD68A2682E54833D00B8DEFC /* RecipeApp4App.swift */,
+				AD6D217F2E7BB25B00DF5033 /* GroceryMapView.swift */,
+				AD68A1F22E54787100B8DEFC /* RecipeApp4 */,
+				AD68A2032E54787300B8DEFC /* RecipeApp4Tests */,
+				AD68A20D2E54787300B8DEFC /* RecipeApp4UITests */,
+				AD68A1F12E54787100B8DEFC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AD68A1F12E54787100B8DEFC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AD68A1F02E54787100B8DEFC /* RecipeApp4.app */,
+				AD68A2002E54787300B8DEFC /* RecipeApp4Tests.xctest */,
+				AD68A20A2E54787300B8DEFC /* RecipeApp4UITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		AD68A1EF2E54787100B8DEFC /* RecipeApp4 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD68A2142E54787300B8DEFC /* Build configuration list for PBXNativeTarget "RecipeApp4" */;
+			buildPhases = (
+				AD68A1EC2E54787100B8DEFC /* Sources */,
+				AD68A1ED2E54787100B8DEFC /* Frameworks */,
+				AD68A1EE2E54787100B8DEFC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				AD68A1F22E54787100B8DEFC /* RecipeApp4 */,
+			);
+			name = RecipeApp4;
+			packageProductDependencies = (
+			);
+			productName = RecipeApp4;
+			productReference = AD68A1F02E54787100B8DEFC /* RecipeApp4.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AD68A1FF2E54787300B8DEFC /* RecipeApp4Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD68A2172E54787300B8DEFC /* Build configuration list for PBXNativeTarget "RecipeApp4Tests" */;
+			buildPhases = (
+				AD68A1FC2E54787300B8DEFC /* Sources */,
+				AD68A1FD2E54787300B8DEFC /* Frameworks */,
+				AD68A1FE2E54787300B8DEFC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AD68A2022E54787300B8DEFC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AD68A2032E54787300B8DEFC /* RecipeApp4Tests */,
+			);
+			name = RecipeApp4Tests;
+			packageProductDependencies = (
+			);
+			productName = RecipeApp4Tests;
+			productReference = AD68A2002E54787300B8DEFC /* RecipeApp4Tests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AD68A2092E54787300B8DEFC /* RecipeApp4UITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AD68A21A2E54787300B8DEFC /* Build configuration list for PBXNativeTarget "RecipeApp4UITests" */;
+			buildPhases = (
+				AD68A2062E54787300B8DEFC /* Sources */,
+				AD68A2072E54787300B8DEFC /* Frameworks */,
+				AD68A2082E54787300B8DEFC /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AD68A20C2E54787300B8DEFC /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AD68A20D2E54787300B8DEFC /* RecipeApp4UITests */,
+			);
+			name = RecipeApp4UITests;
+			packageProductDependencies = (
+			);
+			productName = RecipeApp4UITests;
+			productReference = AD68A20A2E54787300B8DEFC /* RecipeApp4UITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AD68A1E82E54787100B8DEFC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					AD68A1EF2E54787100B8DEFC = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					AD68A1FF2E54787300B8DEFC = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = AD68A1EF2E54787100B8DEFC;
+					};
+					AD68A2092E54787300B8DEFC = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = AD68A1EF2E54787100B8DEFC;
+					};
+				};
+			};
+			buildConfigurationList = AD68A1EB2E54787100B8DEFC /* Build configuration list for PBXProject "RecipeApp4" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AD68A1E72E54787100B8DEFC;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AD68A1F12E54787100B8DEFC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AD68A1EF2E54787100B8DEFC /* RecipeApp4 */,
+				AD68A1FF2E54787300B8DEFC /* RecipeApp4Tests */,
+				AD68A2092E54787300B8DEFC /* RecipeApp4UITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AD68A1EE2E54787100B8DEFC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD68A1FE2E54787300B8DEFC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD68A2082E54787300B8DEFC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AD68A1EC2E54787100B8DEFC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD6D21802E7BB25B00DF5033 /* GroceryMapView.swift in Sources */,
+				AD68A2692E54833D00B8DEFC /* RecipeApp4App.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD68A1FC2E54787300B8DEFC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD68A2062E54787300B8DEFC /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AD68A2022E54787300B8DEFC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AD68A1EF2E54787100B8DEFC /* RecipeApp4 */;
+			targetProxy = AD68A2012E54787300B8DEFC /* PBXContainerItemProxy */;
+		};
+		AD68A20C2E54787300B8DEFC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AD68A1EF2E54787100B8DEFC /* RecipeApp4 */;
+			targetProxy = AD68A20B2E54787300B8DEFC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		AD68A2122E54787300B8DEFC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AD68A2132E54787300B8DEFC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AD68A2152E54787300B8DEFC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = RecipeApp4/RecipeApp4.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RecipeApp4/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RecipeApp4/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nibm.RecipeApp4;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AD68A2162E54787300B8DEFC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = RecipeApp4/RecipeApp4.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"RecipeApp4/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RecipeApp4/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nibm.RecipeApp4;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		AD68A2182E54787300B8DEFC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nibm.RecipeApp4Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RecipeApp4.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RecipeApp4";
+			};
+			name = Debug;
+		};
+		AD68A2192E54787300B8DEFC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nibm.RecipeApp4Tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RecipeApp4.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RecipeApp4";
+			};
+			name = Release;
+		};
+		AD68A21B2E54787300B8DEFC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nibm.RecipeApp4UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RecipeApp4;
+			};
+			name = Debug;
+		};
+		AD68A21C2E54787300B8DEFC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = nibm.RecipeApp4UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RecipeApp4;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		AD68A1EB2E54787100B8DEFC /* Build configuration list for PBXProject "RecipeApp4" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD68A2122E54787300B8DEFC /* Debug */,
+				AD68A2132E54787300B8DEFC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AD68A2142E54787300B8DEFC /* Build configuration list for PBXNativeTarget "RecipeApp4" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD68A2152E54787300B8DEFC /* Debug */,
+				AD68A2162E54787300B8DEFC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AD68A2172E54787300B8DEFC /* Build configuration list for PBXNativeTarget "RecipeApp4Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD68A2182E54787300B8DEFC /* Debug */,
+				AD68A2192E54787300B8DEFC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AD68A21A2E54787300B8DEFC /* Build configuration list for PBXNativeTarget "RecipeApp4UITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AD68A21B2E54787300B8DEFC /* Debug */,
+				AD68A21C2E54787300B8DEFC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AD68A1E82E54787100B8DEFC /* Project object */;
+}
